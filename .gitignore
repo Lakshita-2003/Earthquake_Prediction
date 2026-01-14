@@ -1,0 +1,42 @@
+
+---
+
+# 🚫 .gitignore
+
+```markdown
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# Model files (optional)
+*.h5
+*.keras
+
+# Large generated outputs (optional – uncomment if needed)
+# output_graphs/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
